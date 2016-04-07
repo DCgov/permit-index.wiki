@@ -1,0 +1,3 @@
+The Master Address Repository (MAR) for DC lives on the web <a href="http://octo.dc.gov/node/715602" target="_blank">here</a>.
+
+It contains DC's homegrown query tools, as well as <a href="http://octo.dc.gov/node/715752" target="_blank">Standards</a>, a <a href="http://octo.dc.gov/node/715792" target="_blank">Data Dictionary</a>, <a href="http://octo.dc.gov/node/715842" target="_blank">Geocoder User Guide</a>, and other information pertaining to the MAR.
